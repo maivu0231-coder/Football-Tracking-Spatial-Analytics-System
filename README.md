@@ -1,4 +1,4 @@
-[English](README.md) | [Tiếng Việt](README.vn.md)
+[English](README.md) | [Tiếng Việt](README.vi.md)
 
 # Football Analyst Project
 
