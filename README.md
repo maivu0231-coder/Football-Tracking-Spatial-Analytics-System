@@ -1,3 +1,5 @@
+[English](README.md) | [Tiếng Việt](README.vn.md)
+
 # Football Analyst Project
 
 A computer vision-based football match analysis system that detects and tracks players, referees, and the ball; assigns players to teams based on jersey colors; projects player positions onto a 2D pitch map; and calculates player speed, distance covered, and team ball possession statistics.
